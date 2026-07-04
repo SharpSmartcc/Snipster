@@ -1,4 +1,4 @@
-# Snipster 🖼️
+# SnapForge 🖼️
 
 Snipster is a lightweight Windows tool for capturing full-screen screenshots with a single key press.  
 It saves the screen as either PNG or BMP and provides a simple file dialog to choose the save location.
